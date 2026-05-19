@@ -1,0 +1,39 @@
+                        [1] main.py 실행
+                            │
+                            │  from total_game import GameApp
+                            v
+                        [2] total_game/__init__.py 실행
+                            │
+                            │  from total_game.app import GameApp
+                            v
+                        [3] total_game/app.py 불러오기
+                            │
+                            │  app.py 안에서 필요한 파일들을 import
+                            │
+                            ├─ account.py
+                            ├─ base_game.py
+                            ├─ config.py
+                            ├─ login_manager.py
+                            ├─ ranking_board.py
+                            ├─ updown_game.py
+                            ├─ hangman_game.py
+                            ├─ mukjjippa_game.py
+                            └─ word_store.py
+                            │
+                            v
+                        [4] app = GameApp()
+                            │
+                            │  GameApp 객체 생성
+                            │  로그인 객체, 게임 객체, 기록 객체 생성
+                            v
+                        [5] app.run()
+                            │
+                            │  로그인 시작
+                            │  로그인 성공하면 메인 메뉴 출력
+                            v
+                        [6] 사용자가 게임 선택
+                            │
+                            ├─ 1번 → 업다운 게임
+                            ├─ 2번 → 행맨 게임
+                            ├─ 3번 → 묵찌빠 게임
+                            └─ 4번 → 프로그램 종료

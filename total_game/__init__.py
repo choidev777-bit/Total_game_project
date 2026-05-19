@@ -1,0 +1,1 @@
+from total_game.app import GameApp
